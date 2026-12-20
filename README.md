@@ -2,6 +2,8 @@
 ![Logo](volatility_logo.png)
 ### Burnout Paradise platform-agnostic resource interface
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 ## Installation
 ### Users
 Download and extract the latest version of the application from the [Releases page](https://github.com/BurnoutHints/volatility/releases/latest).
